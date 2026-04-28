@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Odontológica | Especialistas em Sorrisos</title>
+    <meta name="description" content="Especialistas em Odontologia, Estética e Ortodontia. Agende sua avaliação e transforme seu sorriso com tecnologia e cuidado humanizado.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fdfaee',
+                            100: '#f9f1d5',
+                            200: '#f3e1a8',
+                            300: '#eccc74',
+                            400: '#e5b348',
+                            500: '#be986d', // Base Color requested
+                            600: '#c27822',
+                            700: '#a25d1f',
+                            800: '#844a20',
+                            900: '#6b3c1d',
+                            950: '#3e1e0d',
+                        },
+                        neutral: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS for micro animations and scrollbars -->
+    <style>
+        .fade-in-up {
+            animation: fadeInUp 1s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Staggered animations */
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="font-sans text-neutral-800 antialiased bg-neutral-50 selection:bg-brand-200 selection:text-neutral-900">
+
+    <!-- Header / Nav -->
+    <header class="fixed w-full top-0 z-50 glass-card shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <!-- Tooth Icon SVG -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-brand-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 20.5c-1.38-1.54-3-3.69-3-6 0-1.66 1.34-3 3-3s3 1.34 3 3c0 2.31-1.62 4.46-3 6z"></path>
+                        <path d="M18.8 8.12A6.5 6.5 0 0 0 12 2C8.69 2 6 4.69 6 8.5c0 3.32 1.62 6.46 3 8"></path>
+                        <path d="M5.2 8.12A6.5 6.5 0 0 1 12 2c3.31 0 6 2.69 6 6.5 0 3.32-1.62 6.46-3 8"></path>
+                        <path d="M12 11.5v-3"></path>
+                    </svg>
+                    <span class="font-heading font-bold text-xl text-neutral-900 tracking-tight">Clínica<span class="text-brand-500">Premium</span></span>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#hero" class="text-neutral-600 hover:text-brand-500 font-medium transition-colors">Início</a>
+                    <a href="#servicos" class="text-neutral-600 hover:text-brand-500 font-medium transition-colors">Tratamentos</a>
+                    <a href="#sobre" class="text-neutral-600 hover:text-brand-500 font-medium transition-colors">Sobre Nós</a>
+                    <a href="#depoimentos" class="text-neutral-600 hover:text-brand-500 font-medium transition-colors">Pacientes</a>
+                </nav>
+                <div class="hidden md:flex">
+                    <a href="#contato" class="bg-brand-500 hover:bg-brand-600 text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                        Agendar Avaliação
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden relative">
+        <div class="absolute inset-0 z-0 bg-brand-50 opacity-50"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+                <div class="lg:col-span-6 text-center lg:text-left fade-in-up">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-800 text-sm font-semibold mb-6">
+                        <span class="relative flex h-2 w-2">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
+                        </span>
+                        Tecnologia & Conforto
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-neutral-900 leading-tight mb-6">
+                        Transforme Seu Sorriso Com <span class="text-brand-500">Segurança</span> e Tecnologia
+                    </h1>
+                    <p class="text-lg md:text-xl text-neutral-600 mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Descubra o poder de um sorriso confiante através de tratamentos humanizados e de excelência. A saúde bucal que você e sua família merecem está aqui.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#contato" class="inline-flex justify-center items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all shadow-lg hover:shadow-brand-500/30 transform hover:-translate-y-1">
+                            Agendar Minha Avaliação
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-6 mt-16 lg:mt-0 fade-in-up delay-200">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                        <div class="absolute inset-0 bg-brand-500/10 mix-blend-multiply z-10 rounded-2xl"></div>
+                        <img src="assets/hero_image.png" alt="Sorriso confiante" class="w-full h-auto object-cover rounded-2xl transform hover:scale-105 transition-transform duration-700 ease-in-out">
+                        
+                        <!-- Floating Badge -->
+                        <div class="absolute bottom-6 -left-6 lg:left-[-2rem] bg-white p-4 rounded-xl shadow-xl z-20 flex items-center gap-4 animate-bounce" style="animation-duration: 3s;">
+                            <div class="bg-green-100 p-2 rounded-full">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-neutral-900">+5.000</p>
+                                <p class="text-xs text-neutral-500">Sorrisos transformados</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in-up">
+                <h2 class="text-brand-500 font-semibold tracking-wide uppercase text-sm mb-2">Nossas Especialidades</h2>
+                <h3 class="text-3xl md:text-4xl font-heading font-bold text-neutral-900 mb-4">Tratamentos Completos Para Você</h3>
+                <p class="text-neutral-600 text-lg">Aliamos tecnologia de ponta e técnicas avançadas para entregar resultados precisos, estéticos e duradouros.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-neutral-50 rounded-2xl p-8 border border-neutral-100 shadow-sm hover:shadow-xl transition-all duration-300 group hover:-translate-y-2 fade-in-up delay-100">
+                    <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center text-brand-500 mb-6 group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-heading font-bold text-neutral-900 mb-3">Clínica Geral e Prevenção</h4>
+                    <p class="text-neutral-600 mb-6 line-clamp-3">Cuidamos da sua saúde bucal desde a base. Profilaxia, restaurações e check-ups completos para um sorriso saudável a longo prazo.</p>
+                    <a href="#contato" class="text-brand-500 font-medium hover:text-brand-700 inline-flex items-center gap-1">
+                        Saber mais
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-neutral-50 rounded-2xl p-8 border border-neutral-100 shadow-sm hover:shadow-xl transition-all duration-300 group hover:-translate-y-2 fade-in-up delay-200 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-brand-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Mais Procurado</div>
+                    <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center text-brand-500 mb-6 group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-heading font-bold text-neutral-900 mb-3">Estética Dental</h4>
+                    <p class="text-neutral-600 mb-6 line-clamp-3">Renove sua autoestima com clareamento a laser e facetas em resina ou porcelana. Resultados naturais e harmoniosos.</p>
+                    <a href="#contato" class="text-brand-500 font-medium hover:text-brand-700 inline-flex items-center gap-1">
+                        Saber mais
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-neutral-50 rounded-2xl p-8 border border-neutral-100 shadow-sm hover:shadow-xl transition-all duration-300 group hover:-translate-y-2 fade-in-up delay-300">
+                    <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center text-brand-500 mb-6 group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-heading font-bold text-neutral-900 mb-3">Ortodontia / Invisalign</h4>
+                    <p class="text-neutral-600 mb-6 line-clamp-3">Alinhe seu sorriso com máximo conforto e discrição. Trabalhamos com alinhadores invisíveis e aparelhos estéticos modernos.</p>
+                    <a href="#contato" class="text-brand-500 font-medium hover:text-brand-700 inline-flex items-center gap-1">
+                        Saber mais
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-20 bg-neutral-900 text-white relative">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-brand-950/20 clip-diagonal"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="fade-in-up">
+                    <h2 class="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Sobre Nós</h2>
+                    <h3 class="text-3xl md:text-4xl font-heading font-bold mb-6">Cuidado Humanizado e Alta Tecnologia</h3>
+                    
+                    <div class="space-y-6 text-neutral-300 text-lg">
+                        <p>Nossa missão vai além de cuidar de dentes; <strong>nós cuidamos de pessoas</strong>.</p>
+                        <p>Acreditamos que a odontologia moderna deve ser acolhedora, sem dor e focada no bem-estar integral de cada paciente. Com anos de experiência clínica e constante atualização nas melhores técnicas mundiais, oferecemos tratamentos precisos, seguros e altamente personalizados.</p>
+                        <p>Aqui, a tecnologia de ponta encontra o toque humano para transformar vidas através do sorriso, garantindo não apenas estética, mas saúde mastigatória e confiança para o seu dia a dia.</p>
+                    </div>
+                    
+                    <div class="mt-10 grid grid-cols-2 gap-6">
+                        <div>
+                            <p class="text-4xl font-heading font-bold text-brand-400 mb-1">15+</p>
+                            <p class="text-sm text-neutral-400">Anos de Experiência</p>
+                        </div>
+                        <div>
+                            <p class="text-4xl font-heading font-bold text-brand-400 mb-1">100%</p>
+                            <p class="text-sm text-neutral-400">Ambiente Esterilizado</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative fade-in-up delay-200">
+                    <div class="aspect-square rounded-2xl overflow-hidden relative">
+                        <!-- Placeholder for Clinic/Doctor Image. Using a gradient/abstract for demo, or user can replace -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-brand-600 to-neutral-800"></div>
+                        <div class="absolute inset-0 flex items-center justify-center p-8 text-center border-4 border-brand-500/30 rounded-2xl m-4">
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto text-brand-300 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                                </svg>
+                                <p class="text-2xl font-heading font-bold text-white mb-2">Estrutura Premium</p>
+                                <p class="text-neutral-300">Equipamentos de última geração e consultórios planejados para o seu máximo conforto.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section id="depoimentos" class="py-20 bg-brand-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in-up">
+                <h2 class="text-brand-500 font-semibold tracking-wide uppercase text-sm mb-2">Depoimentos</h2>
+                <h3 class="text-3xl md:text-4xl font-heading font-bold text-neutral-900 mb-4">O Que Dizem Nossos Pacientes</h3>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-100 relative fade-in-up delay-100">
+                    <svg class="absolute top-6 left-6 h-10 w-10 text-brand-200" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true">
+                        <path d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z" />
+                    </svg>
+                    <div class="relative z-10 pt-8">
+                        <p class="text-neutral-700 italic text-lg mb-6">"Atenção incrível desde a recepção. Senti total segurança para realizar meu tratamento estético. O resultado das minhas facetas superou todas as expectativas!"</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-brand-200 rounded-full flex items-center justify-center font-bold text-brand-800">MS</div>
+                            <div>
+                                <h5 class="font-bold text-neutral-900">Mariana S.</h5>
+                                <p class="text-sm text-neutral-500">Paciente Estética</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-100 relative fade-in-up delay-200">
+                    <svg class="absolute top-6 left-6 h-10 w-10 text-brand-200" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true">
+                        <path d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z" />
+                    </svg>
+                    <div class="relative z-10 pt-8">
+                        <p class="text-neutral-700 italic text-lg mb-6">"Sempre tive medo de dentista, mas a paciência da equipe e a técnica sem dor me deixaram super tranquilo. Recomendo de olhos fechados."</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-brand-200 rounded-full flex items-center justify-center font-bold text-brand-800">CF</div>
+                            <div>
+                                <h5 class="font-bold text-neutral-900">Carlos F.</h5>
+                                <p class="text-sm text-neutral-500">Paciente Clínica Geral</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contato Section -->
+    <footer id="contato" class="bg-neutral-950 text-neutral-300 py-16 border-t-4 border-brand-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <!-- Branding -->
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-brand-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20.5c-1.38-1.54-3-3.69-3-6 0-1.66 1.34-3 3-3s3 1.34 3 3c0 2.31-1.62 4.46-3 6z"></path>
+                            <path d="M18.8 8.12A6.5 6.5 0 0 0 12 2C8.69 2 6 4.69 6 8.5c0 3.32 1.62 6.46 3 8"></path>
+                            <path d="M5.2 8.12A6.5 6.5 0 0 1 12 2c3.31 0 6 2.69 6 6.5 0 3.32-1.62 6.46-3 8"></path>
+                            <path d="M12 11.5v-3"></path>
+                        </svg>
+                        <span class="font-heading font-bold text-xl text-white tracking-tight">Clínica<span class="text-brand-500">Premium</span></span>
+                    </div>
+                    <p class="text-neutral-400 mb-6 max-w-sm">
+                        Excelência em odontologia para transformar o seu sorriso. Agende sua avaliação e conheça nossa estrutura.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-neutral-800 flex items-center justify-center hover:bg-brand-500 transition-colors text-white">
+                            <svg fill="currentColor" viewBox="0 0 24 24" class="h-5 w-5" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-neutral-800 flex items-center justify-center hover:bg-brand-500 transition-colors text-white">
+                            <svg fill="currentColor" viewBox="0 0 24 24" class="h-5 w-5" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" /></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contatos -->
+                <div>
+                    <h4 class="text-white font-heading font-bold text-lg mb-6">Contatos</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-brand-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                            <span>
+                                <a href="https://wa.me/5511999999999" target="_blank" class="hover:text-brand-400 transition-colors block font-bold text-white">(11) 99999-9999 (WhatsApp)</a>
+                                <span class="text-sm text-neutral-500">Atendimento seg. a sex.</span>
+                            </span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-brand-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                            <a href="mailto:contato@clinicapremium.com.br" class="hover:text-brand-400 transition-colors">contato@clinicapremium.com.br</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Endereço -->
+                <div>
+                    <h4 class="text-white font-heading font-bold text-lg mb-6">Localização</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-brand-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                            <span>
+                                Av. Paulista, 1000 - Conj. 101<br>
+                                Bela Vista, São Paulo - SP<br>
+                                CEP: 01310-100
+                            </span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#" class="mt-6 inline-flex items-center gap-2 text-brand-500 hover:text-brand-400 font-medium">
+                        Ver no Google Maps
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-neutral-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-neutral-500">
+                <p>&copy; 2026 Clínica Premium Odontologia. Todos os direitos reservados.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-white transition-colors">Política de Privacidade</a>
+                    <a href="#" class="hover:text-white transition-colors">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
